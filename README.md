@@ -1,1 +1,1 @@
-# ПР3_Горин
+# Dynamic-Memory-Area
